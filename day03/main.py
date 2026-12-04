@@ -14,11 +14,11 @@ def main():
     file = Path(__file__).parent / "input" / "part1.txt"
     data = file.read_text().strip()
 
-    vertexes = []
+    vertexes = set()
     for (i, line) in enumerate(data.split("\n")):
         for (j, t) in enumerate(line):
             if t == '#':
-                vertexes.append((i, j))
+                vertexes.add((i, j))
 
     squares = set()
     for (i, j) in vertexes:

@@ -3,7 +3,7 @@ from math import prod
 
 
 def main():
-    file = Path("input/part1.txt")
+    file = Path(__file__).parent / "input" / "part1.txt"
     data = file.read_text().strip()
 
     counts = {}
